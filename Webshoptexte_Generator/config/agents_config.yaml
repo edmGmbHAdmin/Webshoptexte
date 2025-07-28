@@ -1,0 +1,220 @@
+# Agent Configuration File
+# Defines capabilities and settings for each agent in the system
+
+agents:
+  excel_analyzer:
+    name: "Excel Analyzer"
+    class: "ExcelAnalyzerAgent"
+    module: "src.agents.excel_analyzer"
+    priority: 1
+    capabilities:
+      - excel_reading
+      - data_extraction
+      - manufacturer_parsing
+      - article_group_identification
+      - batch_processing
+      - data_validation
+    settings:
+      # File handling
+      supported_formats: ["xlsx", "xls"]
+      input_dir: "data/input/excel"
+      output_dir: "data/processed/excel_analyzer"
+      log_dir: "data/logs/excel_analyzer"
+      
+      # Excel column mapping
+      column_mapping:
+        internal_edm: "Art.Nr."  # Column A - read but not processed
+        article_designation: "Art.Bez.1"  # Column B
+        manufacturer_and_group: "Art.Bez.2"  # Column C
+      
+      # Batch processing settings
+      batch_config:
+        max_files_per_batch: 100
+        max_rows_per_file: 50000
+        processing_timeout_minutes: 30
+        parallel_processing: true
+        max_parallel_files: 5
+      
+      # Performance settings
+      max_rows_per_batch: 1000
+      memory_limit_mb: 500
+      
+      # Parsing configuration
+      known_manufacturers: ["SKF", "FAG", "INA", "NSK", "NTN", "TIMKEN", "KOYO", "NACHI"]
+      confidence_threshold: 0.8
+      
+      # Error handling
+      continue_on_row_error: true
+      max_error_percentage: 20  # Stop if more than 20% of rows have errors
+      
+      # Output settings
+      compress_output: false  # Will implement gzip compression later
+      include_parsing_metadata: true
+
+  web_scraper:
+    name: "Web Scraper"
+    class: "WebScraperAgent"
+    priority: 2
+    capabilities:
+      - website_scraping
+      - data_extraction
+      - image_retrieval
+      - document_download
+    settings:
+      request_timeout: 30  # seconds
+      retry_attempts: 3
+      delay_between_requests: 2  # seconds
+      user_agent: "Mozilla/5.0 (compatible; WebshoptexteBot/1.0)"
+      max_concurrent_requests: 5
+
+  data_analyzer:
+    name: "Data Analyzer"
+    class: "DataAnalyzerAgent"
+    priority: 3
+    capabilities:
+      - data_processing
+      - feature_extraction
+      - product_grouping
+      - specification_parsing
+    settings:
+      min_data_completeness: 0.7
+      group_similarity_threshold: 0.8
+      extract_technical_specs: true
+      identify_unique_features: true
+
+  keyword_researcher:
+    name: "Keyword Researcher"
+    class: "KeywordResearcherAgent"
+    module: "src.agents.keyword_researcher"
+    priority: 4
+    capabilities:
+      - keyword_research
+      - search_volume_analysis
+      - competition_analysis
+      - keyword_clustering
+      - trend_identification
+      - german_keyword_variations
+      - long_tail_generation
+      - intent_analysis
+    settings:
+      # Google Ads API Configuration
+      google_ads_customer_id: "${GOOGLE_ADS_CUSTOMER_ID}"
+      google_ads_developer_token: "${GOOGLE_ADS_DEVELOPER_TOKEN}"
+      google_ads_refresh_token: "${GOOGLE_ADS_REFRESH_TOKEN}"
+      google_ads_config_path: "./config/google_ads/google-ads.yaml"
+      
+      # Target Market Settings
+      target_location: "2276"  # Germany
+      language_code: "de"
+      
+      # Keyword Research Parameters
+      min_search_volume: 100
+      max_competition_score: 0.7
+      keywords_per_product: 5
+      include_related_keywords: true
+      analyze_competitor_keywords: true
+      
+      # API Rate Limiting
+      max_requests_per_minute: 60
+      batch_size: 20
+      
+      # Caching
+      enable_caching: true
+      cache_ttl_seconds: 3600  # 1 hour
+      
+      # Error Handling
+      retry_attempts: 3
+      retry_delay_seconds: 5
+
+  text_writer:
+    name: "Text Writer"
+    class: "TextWriterAgent"
+    priority: 5
+    capabilities:
+      - text_generation
+      - seo_optimization
+      - keyword_integration
+      - technical_writing
+      - style_consistency
+    settings:
+      min_description_length: 150
+      max_description_length: 500
+      include_technical_details: true
+      seo_keyword_density: 0.02
+      max_keyword_density: 0.03
+      keyword_placement_strategy: "natural"
+      language: "de"  # German
+
+  text_reviewer:
+    name: "Text Reviewer"
+    class: "TextReviewerAgent"
+    priority: 6
+    capabilities:
+      - quality_check
+      - grammar_validation
+      - technical_accuracy
+      - completeness_check
+      - keyword_validation
+    settings:
+      min_quality_score: 0.85
+      check_technical_terms: true
+      validate_specifications: true
+      grammar_strictness: "high"
+      check_keyword_integration: true
+      max_keyword_stuffing_score: 0.03
+
+  excel_writer:
+    name: "Excel Writer"
+    class: "ExcelWriterAgent"
+    priority: 7
+    capabilities:
+      - excel_updating
+      - data_backup
+      - report_generation
+      - batch_writing
+    settings:
+      backup_location: "data/backups/"
+      write_batch_size: 100
+      create_change_log: true
+      preserve_formatting: true
+
+# Communication settings
+communication:
+  message_bus:
+    type: "redis"
+    host: "localhost"
+    port: 6379
+    db: 0
+    timeout: 5000  # milliseconds
+  
+  retry_policy:
+    max_attempts: 3
+    backoff_multiplier: 2
+    initial_delay: 1000  # milliseconds
+
+# Workflow settings
+workflow:
+  pipeline:
+    - excel_analyzer
+    - web_scraper
+    - data_analyzer
+    - keyword_researcher
+    - text_writer
+    - text_reviewer
+    - excel_writer
+  
+  error_handling:
+    continue_on_error: true
+    log_errors: true
+    error_report_path: "logs/errors/"
+
+# Logging configuration
+logging:
+  level: "INFO"
+  format: "json"
+  handlers:
+    - type: "console"
+    - type: "file"
+      filename: "logs/agents.log"
+      max_size: "10MB"
+      backup_count: 5

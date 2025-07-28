@@ -1,0 +1,115 @@
+# Web Scraper Configuration
+# Defines manufacturer-specific scraping rules and patterns
+
+manufacturers:
+  skf:
+    name: "SKF"
+    base_url: "https://www.skf.com"
+    search_pattern: "/products/rolling-bearings/{article_number}"
+    selectors:
+      product_name: ".product-title h1"
+      description: ".product-description"
+      specifications: ".technical-data table"
+      images: ".product-images img"
+      documents: ".downloads a[href$='.pdf']"
+    data_format: "structured"
+    
+  fag:
+    name: "FAG Schaeffler"
+    base_url: "https://www.schaeffler.com"
+    search_pattern: "/products/{article_number}"
+    selectors:
+      product_name: ".product-header h1"
+      description: ".product-text"
+      specifications: ".product-data-table"
+      images: ".product-gallery img"
+      documents: ".download-section a"
+    data_format: "structured"
+    
+  nsk:
+    name: "NSK"
+    base_url: "https://www.nsk.com"
+    search_pattern: "/products/bearings/{article_number}"
+    selectors:
+      product_name: ".product-name"
+      description: ".product-overview"
+      specifications: ".spec-table"
+      images: ".product-photo img"
+      documents: ".pdf-downloads a"
+    data_format: "structured"
+
+  timken:
+    name: "Timken"
+    base_url: "https://www.timken.com"
+    search_pattern: "/products/{article_number}"
+    selectors:
+      product_name: ".product-title"
+      description: ".product-details"
+      specifications: ".specifications-table"
+      images: ".product-image-gallery img"
+      documents: ".resource-library a"
+    data_format: "structured"
+
+# Common scraping settings
+scraping:
+  headers:
+    Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    Accept-Language: "de-DE,de;q=0.9,en;q=0.8"
+    Accept-Encoding: "gzip, deflate"
+    DNT: "1"
+    Connection: "keep-alive"
+    Upgrade-Insecure-Requests: "1"
+  
+  timeouts:
+    connection: 10  # seconds
+    read: 30  # seconds
+  
+  rate_limiting:
+    requests_per_second: 0.5  # 2 seconds between requests
+    burst_size: 1
+  
+  retry:
+    max_attempts: 3
+    backoff_factor: 2
+    retry_on_status: [429, 500, 502, 503, 504]
+
+# Data extraction patterns
+extraction_patterns:
+  dimensions:
+    - pattern: "(\d+(?:\.\d+)?)\s*x\s*(\d+(?:\.\d+)?)\s*x\s*(\d+(?:\.\d+)?)\s*mm"
+      fields: ["inner_diameter", "outer_diameter", "width"]
+    - pattern: "Ø\s*(\d+(?:\.\d+)?)\s*mm"
+      fields: ["diameter"]
+  
+  load_ratings:
+    - pattern: "C\s*=\s*(\d+(?:\.\d+)?)\s*kN"
+      fields: ["dynamic_load_rating"]
+    - pattern: "C0\s*=\s*(\d+(?:\.\d+)?)\s*kN"
+      fields: ["static_load_rating"]
+  
+  speed_ratings:
+    - pattern: "n\s*=\s*(\d+)\s*min⁻¹"
+      fields: ["speed_rating"]
+    - pattern: "(\d+)\s*RPM"
+      fields: ["max_rpm"]
+
+# Product categories
+categories:
+  ball_bearings:
+    keywords: ["Kugellager", "ball bearing", "rillenkugellager"]
+    subcategories: ["deep groove", "angular contact", "thrust"]
+  
+  roller_bearings:
+    keywords: ["Rollenlager", "roller bearing", "zylinderrollenlager"]
+    subcategories: ["cylindrical", "tapered", "spherical", "needle"]
+  
+  special_bearings:
+    keywords: ["Speziallager", "special bearing"]
+    subcategories: ["ceramic", "stainless", "high temperature"]
+
+# Output format
+output:
+  format: "json"
+  encoding: "utf-8"
+  include_metadata: true
+  timestamp_format: "ISO8601"

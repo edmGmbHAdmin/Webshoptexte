@@ -1,0 +1,28 @@
+# Excel Analyzer Agent Requirements
+# Core dependencies for Excel processing and analysis
+
+# Excel processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # For reading/writing Excel files
+xlrd>=2.0.0      # For older .xls format support
+
+# Data processing
+numpy>=1.24.0
+
+# Async support
+asyncio>=3.4.3
+
+# API dependencies (optional - for REST API)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6  # For file uploads
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+
+# Type checking (development)
+mypy>=1.0.0
+types-openpyxl
+types-requests

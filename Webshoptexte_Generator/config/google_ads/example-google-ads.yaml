@@ -1,0 +1,106 @@
+# Example Google Ads API Configuration File
+# Copy this file to google-ads.yaml and fill in your actual credentials
+
+# IMPORTANT: Never commit the actual google-ads.yaml file with real credentials!
+# Add google-ads.yaml to your .gitignore file
+
+# Developer token from Google Ads API Center
+# For testing, you can use: TEST_DEVELOPER_TOKEN
+developer_token: INSERT_YOUR_DEVELOPER_TOKEN_HERE
+
+# OAuth2 credentials from Google Cloud Console
+client_id: INSERT_YOUR_CLIENT_ID_HERE.apps.googleusercontent.com
+client_secret: INSERT_YOUR_CLIENT_SECRET_HERE
+
+# OAuth2 refresh token
+# Generate this using the provided authentication script
+refresh_token: INSERT_YOUR_REFRESH_TOKEN_HERE
+
+# Optional: Login customer ID (required for manager accounts)
+# Format: 1234567890 (10 digits, no hyphens)
+login_customer_id: INSERT_YOUR_LOGIN_CUSTOMER_ID_HERE
+
+# Use proto-plus messages (recommended)
+use_proto_plus: true
+
+# Optional: Partial failure setting
+# Allows operations to partially succeed
+partial_failure: true
+
+# Optional: Validate only mode (for testing)
+# validate_only: false
+
+# Optional: HTTP proxy configuration
+# http_proxy: http://proxy.example.com:8080
+
+# Logging configuration
+logging:
+  version: 1
+  disable_existing_loggers: false
+  
+  formatters:
+    default:
+      format: '[%(asctime)s - %(name)s - %(levelname)s] %(message)s'
+      datefmt: '%Y-%m-%d %H:%M:%S'
+    
+    detailed:
+      format: |
+        [%(asctime)s - %(name)s - %(levelname)s]
+        File: %(filename)s:%(lineno)d
+        Function: %(funcName)s
+        Message: %(message)s
+      datefmt: '%Y-%m-%d %H:%M:%S'
+  
+  handlers:
+    console:
+      class: logging.StreamHandler
+      level: INFO
+      formatter: default
+      stream: ext://sys.stdout
+    
+    file:
+      class: logging.handlers.RotatingFileHandler
+      level: DEBUG
+      formatter: detailed
+      filename: logs/google_ads_api.log
+      maxBytes: 10485760  # 10MB
+      backupCount: 5
+      encoding: utf-8
+  
+  loggers:
+    google.ads.googleads.client:
+      level: INFO
+      handlers: [console, file]
+      propagate: false
+    
+    google.ads.googleads.interceptors:
+      level: WARNING
+      handlers: [console, file]
+      propagate: false
+  
+  root:
+    level: INFO
+    handlers: [console]
+
+# Custom application settings (not part of Google Ads config)
+# These will be ignored by the Google Ads client
+custom_settings:
+  # Default settings for German market
+  default_location_ids:
+    - "2276"  # Germany
+    - "2040"  # Austria
+    - "2756"  # Switzerland
+  
+  default_language_id: "1001"  # German
+  
+  # Rate limiting settings
+  rate_limit:
+    requests_per_second: 10
+    burst_size: 20
+    max_retries: 5
+  
+  # Caching settings
+  cache:
+    enabled: true
+    ttl_seconds: 604800  # 7 days
+    backend: redis
