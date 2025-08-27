@@ -1,0 +1,682 @@
+[
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6203-2RSH"
+    },
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "17 mm"
+    },
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "40 mm"
+    },
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Breite",
+        "Ausprägung": "12 mm"
+    },
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "9.95 kN"
+    },
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "4.75 kN"
+    },
+    {
+        "Artikelnr": 1065516,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "12000 U/min"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6206-2RS1"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "30 mm"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "62 mm"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Breite",
+        "Ausprägung": "16 mm"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "20.3 kN"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "11.2 kN"
+    },
+    {
+        "Artikelnr": 1065618,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "8000 U/min"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "FAG"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "22314-E1-XL"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "70 mm"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "150 mm"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Breite",
+        "Ausprägung": "51 mm"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "390 kN"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "390 kN"
+    },
+    {
+        "Artikelnr": 1098361,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "4800 U/min"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "FAG"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "NU314-E-XL-TVP2"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "70 mm"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "150 mm"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Breite",
+        "Ausprägung": "35 mm"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "242 kN"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "222 kN"
+    },
+    {
+        "Artikelnr": 1097453,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "5500 U/min"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6202-2RSH"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "15 mm"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "35 mm"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Breite",
+        "Ausprägung": "11 mm"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "8.06 kN"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "3.75 kN"
+    },
+    {
+        "Artikelnr": 1065479,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "13000 U/min"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6205-2RSH"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "25 mm"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "52 mm"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Breite",
+        "Ausprägung": "15 mm"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "14.8 kN"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "7.8 kN"
+    },
+    {
+        "Artikelnr": 1065582,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "8500 U/min"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6207-2RS1"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "35 mm"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "72 mm"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Breite",
+        "Ausprägung": "17 mm"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "27 kN"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "15.3 kN"
+    },
+    {
+        "Artikelnr": 1065652,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "6300 U/min"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6303-2RSH"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "17 mm"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "47 mm"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Breite",
+        "Ausprägung": "14 mm"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "14.3 kN"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "6.55 kN"
+    },
+    {
+        "Artikelnr": 1066078,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "11000 U/min"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6003-2RSH"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "17 mm"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "35 mm"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Breite",
+        "Ausprägung": "10 mm"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "6.37 kN"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "3.25 kN"
+    },
+    {
+        "Artikelnr": 1064881,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "13000 U/min"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6005-2RSH"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "25 mm"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "47 mm"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Breite",
+        "Ausprägung": "12 mm"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "11.9 kN"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "6.55 kN"
+    },
+    {
+        "Artikelnr": 1064920,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "9500 U/min"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6009-2RS1"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "45 mm"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "75 mm"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Breite",
+        "Ausprägung": "16 mm"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "22.1 kN"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "14.6 kN"
+    },
+    {
+        "Artikelnr": 1064994,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "5600 U/min"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6006-2RS1/C3"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "30 mm"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "55 mm"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Breite",
+        "Ausprägung": "13 mm"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "13.8 kN"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "8.3 kN"
+    },
+    {
+        "Artikelnr": 1064943,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "8000 U/min"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "FAG"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6206-C-2HRS-C3"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "30 mm"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "62 mm"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Breite",
+        "Ausprägung": "16 mm"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "20.8 kN"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "11.3 kN"
+    },
+    {
+        "Artikelnr": 1100023,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "10200 U/min"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "FAG"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6002-C-2HRS"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "15 mm"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "32 mm"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Breite",
+        "Ausprägung": "9 mm"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "6.0 kN"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "2.85 kN"
+    },
+    {
+        "Artikelnr": 1099598,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "20300 U/min"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "626-2RSH"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "6 mm"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "19 mm"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Breite",
+        "Ausprägung": "6 mm"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "2.34 kN"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "0.95 kN"
+    },
+    {
+        "Artikelnr": 1065984,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "24000 U/min"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "SKF"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6012-2RS1"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "60 mm"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "95 mm"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Breite",
+        "Ausprägung": "18 mm"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "30.7 kN"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "23.2 kN"
+    },
+    {
+        "Artikelnr": 1065033,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "4300 U/min"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Hersteller",
+        "Ausprägung": "FAG"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Bezeichnung",
+        "Ausprägung": "6212-2RSR"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "60 mm"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "110 mm"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Breite",
+        "Ausprägung": "22 mm"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "57 kN"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "36.5 kN"
+    },
+    {
+        "Artikelnr": 1100035,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "3550 U/min"
+    }
+]
