@@ -1,0 +1,43 @@
+{
+  "version": "2.0",
+  "bore_groups": {
+    "17": {
+      "bearings": {
+        "6003": {"D": 35, "B": 10, "C": 6.00, "C0": 2.85, "weight": 0.039},
+        "6203": {"D": 40, "B": 12, "C": 9.56, "C0": 4.75, "weight": 0.065},
+        "6303": {"D": 47, "B": 14, "C": 13.50, "C0": 6.55, "weight": 0.115},
+        "6403": {"D": 62, "B": 17, "C": 21.60, "C0": 11.20, "weight": 0.232}
+      }
+    },
+    "20": {
+      "bearings": {
+        "6004": {"D": 42, "B": 12, "C": 9.36, "C0": 4.75, "weight": 0.069},
+        "6204": {"D": 47, "B": 14, "C": 12.70, "C0": 6.55, "weight": 0.106},
+        "6304": {"D": 52, "B": 15, "C": 15.90, "C0": 7.80, "weight": 0.144},
+        "6404": {"D": 72, "B": 19, "C": 30.70, "C0": 15.90, "weight": 0.370}
+      }
+    },
+    "25": {
+      "bearings": {
+        "6005": {"D": 47, "B": 12, "C": 10.00, "C0": 5.40, "weight": 0.080},
+        "6205": {"D": 52, "B": 15, "C": 14.00, "C0": 7.80, "weight": 0.128},
+        "6305": {"D": 62, "B": 17, "C": 22.50, "C0": 11.60, "weight": 0.232},
+        "6405": {"D": 80, "B": 21, "C": 36.40, "C0": 20.40, "weight": 0.510}
+      }
+    },
+    "30": {
+      "bearings": {
+        "6006": {"D": 55, "B": 13, "C": 13.30, "C0": 8.30, "weight": 0.116},
+        "6206": {"D": 62, "B": 16, "C": 19.50, "C0": 11.20, "weight": 0.199},
+        "6306": {"D": 72, "B": 19, "C": 28.10, "C0": 16.00, "weight": 0.349},
+        "6406": {"D": 90, "B": 23, "C": 43.60, "C0": 25.00, "weight": 0.700}
+      }
+    }
+  },
+  "series_info": {
+    "60xx": {"name": "Extra leichte Reihe", "typical_use": "Hohe Drehzahlen, geringe Lasten"},
+    "62xx": {"name": "Leichte Reihe", "typical_use": "Standardanwendungen, ausgewogen"},
+    "63xx": {"name": "Mittlere Reihe", "typical_use": "Höhere Radiallasten"},
+    "64xx": {"name": "Schwere Reihe", "typical_use": "Hohe Radiallasten, niedrige Drehzahlen"}
+  }
+}

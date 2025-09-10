@@ -1,0 +1,106 @@
+{
+  "products": [
+    {
+      "row_index": 1,
+      "article_number": "1065516",
+      "description_1": "6203-2RSH",
+      "description_2": "SKF Rillenkugellager, einreihig, abgedichtet",
+      "manufacturer": "SKF",
+      "product_group": "Rillenkugellager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 2,
+      "article_number": "1065618",
+      "description_1": "6206-2RS1",
+      "description_2": "SKF Rillenkugellager, einreihig, abgedichtet",
+      "manufacturer": "SKF",
+      "product_group": "Rillenkugellager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 3,
+      "article_number": "1191119",
+      "description_1": "UCFL204-J7",
+      "description_2": "",
+      "manufacturer": "Unbekannt",
+      "product_group": "Sonstige Lager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 4,
+      "article_number": "1098361",
+      "description_1": "22314-E1-XL",
+      "description_2": "FAG Pendelrollenlager mit zylindrischer Bohrung",
+      "manufacturer": "FAG",
+      "product_group": "Pendelrollenlager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 5,
+      "article_number": "1097453",
+      "description_1": "NU314-E-XL-TVP2",
+      "description_2": "FAG Zylinderrollenlager mit Käfig",
+      "manufacturer": "FAG",
+      "product_group": "Zylinderrollenlager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 6,
+      "article_number": "1163067",
+      "description_1": "30206",
+      "description_2": "SKF metrisches Kegelrollenlager, einreihig",
+      "manufacturer": "SKF",
+      "product_group": "Kegelrollenlager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 7,
+      "article_number": "1198188",
+      "description_1": "30209",
+      "description_2": "SKF metrisches Kegelrollenlager, einreihig",
+      "manufacturer": "SKF",
+      "product_group": "Kegelrollenlager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 8,
+      "article_number": "1210399",
+      "description_1": "63802-2RSR-HLC",
+      "description_2": "",
+      "manufacturer": "Unbekannt",
+      "product_group": "Rillenkugellager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 9,
+      "article_number": "1099842",
+      "description_1": "61903-2RSR",
+      "description_2": "FAG Rillenkugellager, einreihig, abgedichtet",
+      "manufacturer": "FAG",
+      "product_group": "Rillenkugellager",
+      "technical_data": {}
+    },
+    {
+      "row_index": 10,
+      "article_number": "1100366",
+      "description_1": "6312-2Z-C3",
+      "description_2": "FAG Rillenkugellager, einreihig, abgedeckt",
+      "manufacturer": "FAG",
+      "product_group": "Rillenkugellager",
+      "technical_data": {}
+    }
+  ],
+  "total_count": 10,
+  "processing_date": "2025-08-26T11:08:44.091103",
+  "source_file": "C:\\Users\\WST-EDM-01\\Documents\\Webshoptexte\\data\\raw\\products.xlsx",
+  "metadata": {
+    "total_rows_in_file": 5493,
+    "processed_rows": 10,
+    "identified_columns": {
+      "article_number": "Art.Nr.",
+      "description_1": "Art.Bez.1",
+      "description_2": "Art.Bez.2"
+    }
+  }
+}

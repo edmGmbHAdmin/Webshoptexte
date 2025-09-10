@@ -1,0 +1,4362 @@
+[
+    {
+        "article_number": 1065516,
+        "product_code": "6203",
+        "full_designation": "6203-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1065516,
+            "Art.Bez.1": "6203-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 35,
+                "B": 10,
+                "C": 6.0,
+                "C0": 2.85,
+                "weight": 0.039
+            },
+            {
+                "D": 40,
+                "B": 12,
+                "C": 9.56,
+                "C0": 4.75,
+                "weight": 0.065
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 13.5,
+                "C0": 6.55,
+                "weight": 0.115
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 21.6,
+                "C0": 11.2,
+                "weight": 0.232
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1065618,
+        "product_code": "6206",
+        "full_designation": "6206-2RS1 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1065618,
+            "Art.Bez.1": "6206-2RS1",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1191119,
+        "product_code": "",
+        "full_designation": "UCFL204-J7 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": 20,
+        "source_row": {
+            "Art.Nr.": 1191119,
+            "Art.Bez.1": "UCFL204-J7",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ],
+        "outer_diameter_mm": 49.2,
+        "width_mm": 31
+    },
+    {
+        "article_number": 1098361,
+        "product_code": "22314",
+        "full_designation": "22314-E1-XL FAG Pendelrollenlager mit zylindrischer Bohrung",
+        "manufacturer": "FAG",
+        "series": "22",
+        "bore_mm": 70,
+        "source_row": {
+            "Art.Nr.": 1098361,
+            "Art.Bez.1": "22314-E1-XL",
+            "Art.Bez.2": "FAG Pendelrollenlager mit zylindrischer Bohrung"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ],
+        "outer_diameter_mm": 150,
+        "width_mm": 51
+    },
+    {
+        "article_number": 1097453,
+        "product_code": "NU314",
+        "full_designation": "NU314-E-XL-TVP2 FAG Zylinderrollenlager mit Käfig",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": 70,
+        "source_row": {
+            "Art.Nr.": 1097453,
+            "Art.Bez.1": "NU314-E-XL-TVP2",
+            "Art.Bez.2": "FAG Zylinderrollenlager mit Käfig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ],
+        "outer_diameter_mm": 150,
+        "width_mm": 35
+    },
+    {
+        "article_number": 1163067,
+        "product_code": "30206",
+        "full_designation": "30206 SKF metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "SKF",
+        "series": "30",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1163067,
+            "Art.Bez.1": 30206,
+            "Art.Bez.2": "SKF metrisches Kegelrollenlager, einreihig"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1198188,
+        "product_code": "30209",
+        "full_designation": "30209 SKF metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "SKF",
+        "series": "30",
+        "bore_mm": 45,
+        "source_row": {
+            "Art.Nr.": 1198188,
+            "Art.Bez.1": 30209,
+            "Art.Bez.2": "SKF metrisches Kegelrollenlager, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1210399,
+        "product_code": "63802",
+        "full_designation": "63802-2RSR-HLC nan",
+        "manufacturer": "Unknown",
+        "series": "63",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1210399,
+            "Art.Bez.1": "63802-2RSR-HLC",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099842,
+        "product_code": "61903",
+        "full_designation": "61903-2RSR FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "61",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1099842,
+            "Art.Bez.1": "61903-2RSR",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 35,
+                "B": 10,
+                "C": 6.0,
+                "C0": 2.85,
+                "weight": 0.039
+            },
+            {
+                "D": 40,
+                "B": 12,
+                "C": 9.56,
+                "C0": 4.75,
+                "weight": 0.065
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 13.5,
+                "C0": 6.55,
+                "weight": 0.115
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 21.6,
+                "C0": 11.2,
+                "weight": 0.232
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100366,
+        "product_code": "6312",
+        "full_designation": "6312-2Z-C3 FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "63",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1100366,
+            "Art.Bez.1": "6312-2Z-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1066295,
+        "product_code": "6312",
+        "full_designation": "6312-2RS1/C3 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1066295,
+            "Art.Bez.1": "6312-2RS1/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1066349,
+        "product_code": "6316",
+        "full_designation": "6316-2RS1/C3 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1066349,
+            "Art.Bez.1": "6316-2RS1/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064881,
+        "product_code": "6003",
+        "full_designation": "6003-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1064881,
+            "Art.Bez.1": "6003-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 35,
+                "B": 10,
+                "C": 6.0,
+                "C0": 2.85,
+                "weight": 0.039
+            },
+            {
+                "D": 40,
+                "B": 12,
+                "C": 9.56,
+                "C0": 4.75,
+                "weight": 0.065
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 13.5,
+                "C0": 6.55,
+                "weight": 0.115
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 21.6,
+                "C0": 11.2,
+                "weight": 0.232
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064920,
+        "product_code": "6005",
+        "full_designation": "6005-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 25,
+        "source_row": {
+            "Art.Nr.": 1064920,
+            "Art.Bez.1": "6005-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 47,
+                "B": 12,
+                "C": 10.0,
+                "C0": 5.4,
+                "weight": 0.08
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 14.0,
+                "C0": 7.8,
+                "weight": 0.128
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 22.5,
+                "C0": 11.6,
+                "weight": 0.232
+            },
+            {
+                "D": 80,
+                "B": 21,
+                "C": 36.4,
+                "C0": 20.4,
+                "weight": 0.51
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1065479,
+        "product_code": "6202",
+        "full_designation": "6202-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1065479,
+            "Art.Bez.1": "6202-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1132049,
+        "product_code": "SUC206",
+        "full_designation": "SUC206 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1132049,
+            "Art.Bez.1": "SUC206",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064994,
+        "product_code": "6009",
+        "full_designation": "6009-2RS1 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 45,
+        "source_row": {
+            "Art.Nr.": 1064994,
+            "Art.Bez.1": "6009-2RS1",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064943,
+        "product_code": "6006",
+        "full_designation": "6006-2RS1/C3 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1064943,
+            "Art.Bez.1": "6006-2RS1/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100070,
+        "product_code": "6206",
+        "full_designation": "6206-2Z-C3 FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1100070,
+            "Art.Bez.1": "6206-2Z-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100023,
+        "product_code": "6206",
+        "full_designation": "6206-C-2HRS-C3 FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1100023,
+            "Art.Bez.1": "6206-C-2HRS-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099598,
+        "product_code": "6002",
+        "full_designation": "6002-C-2HRS FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "60",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1099598,
+            "Art.Bez.1": "6002-C-2HRS",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1232928,
+        "product_code": "32012",
+        "full_designation": "32012 X SKF metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "SKF",
+        "series": "32",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1232928,
+            "Art.Bez.1": "32012 X",
+            "Art.Bez.2": "SKF metrisches Kegelrollenlager, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1065984,
+        "product_code": "",
+        "full_designation": "626-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1065984,
+            "Art.Bez.1": "626-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1081142,
+        "product_code": "3310",
+        "full_designation": "3310-BD-XL-TVH-L285 FAG Schrägkugellager, zweireihig",
+        "manufacturer": "FAG",
+        "series": "33",
+        "bore_mm": 50,
+        "source_row": {
+            "Art.Nr.": 1081142,
+            "Art.Bez.1": "3310-BD-XL-TVH-L285",
+            "Art.Bez.2": "FAG Schrägkugellager, zweireihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1082237,
+        "product_code": "HK1416",
+        "full_designation": "HK1416-2RS-L271 INA Nadelhülse mit Käfig, beidseitig abgedichtet",
+        "manufacturer": "INA",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1082237,
+            "Art.Bez.1": "HK1416-2RS-L271",
+            "Art.Bez.2": "INA Nadelhülse mit Käfig, beidseitig abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1065033,
+        "product_code": "6012",
+        "full_designation": "6012-2RS1 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1065033,
+            "Art.Bez.1": "6012-2RS1",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1065738,
+        "product_code": "6210",
+        "full_designation": "6210-2RS1 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 50,
+        "source_row": {
+            "Art.Nr.": 1065738,
+            "Art.Bez.1": "6210-2RS1",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1149738,
+        "product_code": "",
+        "full_designation": "32224U nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1149738,
+            "Art.Bez.1": "32224U",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1146048,
+        "product_code": "",
+        "full_designation": "23130EMW33C3 SNR Zweireihiges Pendelrollenlager",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1146048,
+            "Art.Bez.1": "23130EMW33C3",
+            "Art.Bez.2": "SNR Zweireihiges Pendelrollenlager"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1156197,
+        "product_code": "FRR40",
+        "full_designation": "FRR40-1AS nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1156197,
+            "Art.Bez.1": "FRR40-1AS",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1156196,
+        "product_code": "FR40",
+        "full_designation": "FR40-1AS nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1156196,
+            "Art.Bez.1": "FR40-1AS",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1157039,
+        "product_code": "",
+        "full_designation": "608-2RSH nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1157039,
+            "Art.Bez.1": "608-2RSH",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1102892,
+        "product_code": "6006",
+        "full_designation": "6006-2Z FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "60",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1102892,
+            "Art.Bez.1": "6006-2Z",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1164235,
+        "product_code": "UC206",
+        "full_designation": "UC206 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1164235,
+            "Art.Bez.1": "UC206",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1072497,
+        "product_code": "",
+        "full_designation": "YET 206 SKF Y-Lager mit Exzenterringbefestigung",
+        "manufacturer": "SKF",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1072497,
+            "Art.Bez.1": "YET 206",
+            "Art.Bez.2": "SKF Y-Lager mit Exzenterringbefestigung"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1102170,
+        "product_code": "",
+        "full_designation": "H316 FAG Spannhülse",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1102170,
+            "Art.Bez.1": "H316",
+            "Art.Bez.2": "FAG Spannhülse"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1096173,
+        "product_code": "DH516",
+        "full_designation": "DH516 FAG Zweilippendichtung für SNV Stehlagergehäuse",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1096173,
+            "Art.Bez.1": "DH516",
+            "Art.Bez.2": "FAG Zweilippendichtung für SNV Stehlagergehäuse"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1063082,
+        "product_code": "22216",
+        "full_designation": "22216 EK/C3 SKF Pendelrollenlager",
+        "manufacturer": "SKF",
+        "series": "22",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1063082,
+            "Art.Bez.1": "22216 EK/C3",
+            "Art.Bez.2": "SKF Pendelrollenlager"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1080729,
+        "product_code": "1301",
+        "full_designation": "1301-TVH FAG Pendelkugellager mit zylindrischer Bohrung",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1080729,
+            "Art.Bez.1": "1301-TVH",
+            "Art.Bez.2": "FAG Pendelkugellager mit zylindrischer Bohrung"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1205975,
+        "product_code": "US208",
+        "full_designation": "US208.G1N nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1205975,
+            "Art.Bez.1": "US208.G1N",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100035,
+        "product_code": "6212",
+        "full_designation": "6212-2RSR FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1100035,
+            "Art.Bez.1": "6212-2RSR",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100343,
+        "product_code": "6312",
+        "full_designation": "6312-2RSR FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "63",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1100343,
+            "Art.Bez.1": "6312-2RSR",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100018,
+        "product_code": "6205",
+        "full_designation": "6205-C-2HRS FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 25,
+        "source_row": {
+            "Art.Nr.": 1100018,
+            "Art.Bez.1": "6205-C-2HRS",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 47,
+                "B": 12,
+                "C": 10.0,
+                "C0": 5.4,
+                "weight": 0.08
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 14.0,
+                "C0": 7.8,
+                "weight": 0.128
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 22.5,
+                "C0": 11.6,
+                "weight": 0.232
+            },
+            {
+                "D": 80,
+                "B": 21,
+                "C": 36.4,
+                "C0": 20.4,
+                "weight": 0.51
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100014,
+        "product_code": "6204",
+        "full_designation": "6204-C-2HRS FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 20,
+        "source_row": {
+            "Art.Nr.": 1100014,
+            "Art.Bez.1": "6204-C-2HRS",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 42,
+                "B": 12,
+                "C": 9.36,
+                "C0": 4.75,
+                "weight": 0.069
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 12.7,
+                "C0": 6.55,
+                "weight": 0.106
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 15.9,
+                "C0": 7.8,
+                "weight": 0.144
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 30.7,
+                "C0": 15.9,
+                "weight": 0.37
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1084688,
+        "product_code": "",
+        "full_designation": "PCJT50-XL-N INA Zweiloch-Flanschlager-Gehäuseeinheiten,",
+        "manufacturer": "INA",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1084688,
+            "Art.Bez.1": "PCJT50-XL-N",
+            "Art.Bez.2": "INA Zweiloch-Flanschlager-Gehäuseeinheiten,"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1069330,
+        "product_code": "",
+        "full_designation": "LGHB2/0.4 SKF-Fett 400g",
+        "manufacturer": "SKF",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1069330,
+            "Art.Bez.1": "LGHB2/0.4",
+            "Art.Bez.2": "SKF-Fett 400g"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064905,
+        "product_code": "6004",
+        "full_designation": "6004-2Z SKF Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 20,
+        "source_row": {
+            "Art.Nr.": 1064905,
+            "Art.Bez.1": "6004-2Z",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [
+            {
+                "D": 42,
+                "B": 12,
+                "C": 9.36,
+                "C0": 4.75,
+                "weight": 0.069
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 12.7,
+                "C0": 6.55,
+                "weight": 0.106
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 15.9,
+                "C0": 7.8,
+                "weight": 0.144
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 30.7,
+                "C0": 15.9,
+                "weight": 0.37
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1102891,
+        "product_code": "6005",
+        "full_designation": "6005-2Z FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "60",
+        "bore_mm": 25,
+        "source_row": {
+            "Art.Nr.": 1102891,
+            "Art.Bez.1": "6005-2Z",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [
+            {
+                "D": 47,
+                "B": 12,
+                "C": 10.0,
+                "C0": 5.4,
+                "weight": 0.08
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 14.0,
+                "C0": 7.8,
+                "weight": 0.128
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 22.5,
+                "C0": 11.6,
+                "weight": 0.232
+            },
+            {
+                "D": 80,
+                "B": 21,
+                "C": 36.4,
+                "C0": 20.4,
+                "weight": 0.51
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100323,
+        "product_code": "6303",
+        "full_designation": "6303-2RSR FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "63",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1100323,
+            "Art.Bez.1": "6303-2RSR",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 35,
+                "B": 10,
+                "C": 6.0,
+                "C0": 2.85,
+                "weight": 0.039
+            },
+            {
+                "D": 40,
+                "B": 12,
+                "C": 9.56,
+                "C0": 4.75,
+                "weight": 0.065
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 13.5,
+                "C0": 6.55,
+                "weight": 0.115
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 21.6,
+                "C0": 11.2,
+                "weight": 0.232
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100004,
+        "product_code": "6202",
+        "full_designation": "6202-C-2HRS FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1100004,
+            "Art.Bez.1": "6202-C-2HRS",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1232764,
+        "product_code": "61904",
+        "full_designation": "61904-2RSR nan",
+        "manufacturer": "Unknown",
+        "series": "61",
+        "bore_mm": 20,
+        "source_row": {
+            "Art.Nr.": 1232764,
+            "Art.Bez.1": "61904-2RSR",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [
+            {
+                "D": 42,
+                "B": 12,
+                "C": 9.36,
+                "C0": 4.75,
+                "weight": 0.069
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 12.7,
+                "C0": 6.55,
+                "weight": 0.106
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 15.9,
+                "C0": 7.8,
+                "weight": 0.144
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 30.7,
+                "C0": 15.9,
+                "weight": 0.37
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100022,
+        "product_code": "6206",
+        "full_designation": "6206-C-2HRS FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1100022,
+            "Art.Bez.1": "6206-C-2HRS",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1072082,
+        "product_code": "",
+        "full_designation": "TSN 526 L SKF Zweilippendichtung für SNL Stehlagergehäuse",
+        "manufacturer": "SKF",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1072082,
+            "Art.Bez.1": "TSN 526 L",
+            "Art.Bez.2": "SKF Zweilippendichtung für SNL Stehlagergehäuse"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099215,
+        "product_code": "30212",
+        "full_designation": "30212-XL FAG metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "FAG",
+        "series": "30",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1099215,
+            "Art.Bez.1": "30212-XL",
+            "Art.Bez.2": "FAG metrisches Kegelrollenlager, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100364,
+        "product_code": "6310",
+        "full_designation": "6310-2Z-C3 FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "63",
+        "bore_mm": 50,
+        "source_row": {
+            "Art.Nr.": 1100364,
+            "Art.Bez.1": "6310-2Z-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1100031,
+        "product_code": "6210",
+        "full_designation": "6210-2RSR-C3 FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 50,
+        "source_row": {
+            "Art.Nr.": 1100031,
+            "Art.Bez.1": "6210-2RSR-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1114906,
+        "product_code": "6317",
+        "full_designation": "6317 M/C3VL0241 nan",
+        "manufacturer": "Unknown",
+        "series": "63",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1114906,
+            "Art.Bez.1": "6317 M/C3VL0241",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064525,
+        "product_code": "33212",
+        "full_designation": "33212 SKF metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "SKF",
+        "series": "33",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1064525,
+            "Art.Bez.1": 33212,
+            "Art.Bez.2": "SKF metrisches Kegelrollenlager, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1065844,
+        "product_code": "6215",
+        "full_designation": "6215/C3 SKF Rillenkugellager, einreihig",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1065844,
+            "Art.Bez.1": "6215/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1066310,
+        "product_code": "6313",
+        "full_designation": "6313-2RS1/C3 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1066310,
+            "Art.Bez.1": "6313-2RS1/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1213875,
+        "product_code": "3205",
+        "full_designation": "3205 A-2RS1/C3 SKF Schrägkugellager, abgedichtet, zweireihig",
+        "manufacturer": "SKF",
+        "series": "32",
+        "bore_mm": 25,
+        "source_row": {
+            "Art.Nr.": 1213875,
+            "Art.Bez.1": "3205 A-2RS1/C3",
+            "Art.Bez.2": "SKF Schrägkugellager, abgedichtet, zweireihig"
+        },
+        "comparison_products": [
+            {
+                "D": 47,
+                "B": 12,
+                "C": 10.0,
+                "C0": 5.4,
+                "weight": 0.08
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 14.0,
+                "C0": 7.8,
+                "weight": 0.128
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 22.5,
+                "C0": 11.6,
+                "weight": 0.232
+            },
+            {
+                "D": 80,
+                "B": 21,
+                "C": 36.4,
+                "C0": 20.4,
+                "weight": 0.51
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064303,
+        "product_code": "3212",
+        "full_designation": "3212 A SKF Schrägkugellager, zweireihig",
+        "manufacturer": "SKF",
+        "series": "32",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1064303,
+            "Art.Bez.1": "3212 A",
+            "Art.Bez.2": "SKF Schrägkugellager, zweireihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1062668,
+        "product_code": "1310",
+        "full_designation": "1310 ETN9 SKF Pendelkugellager",
+        "manufacturer": "SKF",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1062668,
+            "Art.Bez.1": "1310 ETN9",
+            "Art.Bez.2": "SKF Pendelkugellager"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1102918,
+        "product_code": "6204",
+        "full_designation": "6204-C-2Z FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 20,
+        "source_row": {
+            "Art.Nr.": 1102918,
+            "Art.Bez.1": "6204-C-2Z",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [
+            {
+                "D": 42,
+                "B": 12,
+                "C": 9.36,
+                "C0": 4.75,
+                "weight": 0.069
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 12.7,
+                "C0": 6.55,
+                "weight": 0.106
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 15.9,
+                "C0": 7.8,
+                "weight": 0.144
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 30.7,
+                "C0": 15.9,
+                "weight": 0.37
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099643,
+        "product_code": "6001",
+        "full_designation": "6001-C-2Z-C3 FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "60",
+        "bore_mm": 12,
+        "source_row": {
+            "Art.Nr.": 1099643,
+            "Art.Bez.1": "6001-C-2Z-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1102888,
+        "product_code": "6002",
+        "full_designation": "6002-C-2Z FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "60",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1102888,
+            "Art.Bez.1": "6002-C-2Z",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064605,
+        "product_code": "51106",
+        "full_designation": "51106 SKF Axial-Rillenkugellager, einseitig wirkend",
+        "manufacturer": "SKF",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1064605,
+            "Art.Bez.1": 51106,
+            "Art.Bez.2": "SKF Axial-Rillenkugellager, einseitig wirkend"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1207183,
+        "product_code": "FA106",
+        "full_designation": "RABRB25/62-FA106 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1207183,
+            "Art.Bez.1": "RABRB25/62-FA106",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1082256,
+        "product_code": "HK1616",
+        "full_designation": "HK1616-B INA Nadelhülse mit Käfig",
+        "manufacturer": "INA",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1082256,
+            "Art.Bez.1": "HK1616-B",
+            "Art.Bez.2": "INA Nadelhülse mit Käfig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099841,
+        "product_code": "61902",
+        "full_designation": "61902-2RSR FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "61",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1099841,
+            "Art.Bez.1": "61902-2RSR",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1142348,
+        "product_code": "",
+        "full_designation": "NLM21030-075105 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1142348,
+            "Art.Bez.1": "NLM21030-075105",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1066080,
+        "product_code": "6303",
+        "full_designation": "6303-2RSH/C3GJN SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1066080,
+            "Art.Bez.1": "6303-2RSH/C3GJN",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 35,
+                "B": 10,
+                "C": 6.0,
+                "C0": 2.85,
+                "weight": 0.039
+            },
+            {
+                "D": 40,
+                "B": 12,
+                "C": 9.56,
+                "C0": 4.75,
+                "weight": 0.065
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 13.5,
+                "C0": 6.55,
+                "weight": 0.115
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 21.6,
+                "C0": 11.2,
+                "weight": 0.232
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099208,
+        "product_code": "30206",
+        "full_designation": "30206 FAG metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "FAG",
+        "series": "30",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1099208,
+            "Art.Bez.1": 30206,
+            "Art.Bez.2": "FAG metrisches Kegelrollenlager, einreihig"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099293,
+        "product_code": "32007",
+        "full_designation": "32007-X-XL FAG metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "FAG",
+        "series": "32",
+        "bore_mm": 35,
+        "source_row": {
+            "Art.Nr.": 1099293,
+            "Art.Bez.1": "32007-X-XL",
+            "Art.Bez.2": "FAG metrisches Kegelrollenlager, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1096768,
+        "product_code": "",
+        "full_designation": "KLM67048-LM67010 FAG Kegelrollenlager, zöllig",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1096768,
+            "Art.Bez.1": "KLM67048-LM67010",
+            "Art.Bez.2": "FAG Kegelrollenlager, zöllig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1096757,
+        "product_code": "",
+        "full_designation": "KLM11949-LM11910 FAG Kegelrollenlager, zöllig",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1096757,
+            "Art.Bez.1": "KLM11949-LM11910",
+            "Art.Bez.2": "FAG Kegelrollenlager, zöllig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099871,
+        "product_code": "6202",
+        "full_designation": "6202-C-C3 FAG Rillenkugellager, einreihig",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1099871,
+            "Art.Bez.1": "6202-C-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1097406,
+        "product_code": "NU305",
+        "full_designation": "NU305-E-XL-TVP2 FAG Zylinderrollenlager mit Käfig",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1097406,
+            "Art.Bez.1": "NU305-E-XL-TVP2",
+            "Art.Bez.2": "FAG Zylinderrollenlager mit Käfig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1232606,
+        "product_code": "",
+        "full_designation": "3207S C3 NTN Schrägkugellager, zweireihig, Stahlkäfig",
+        "manufacturer": "NTN",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1232606,
+            "Art.Bez.1": "3207S C3",
+            "Art.Bez.2": "NTN Schrägkugellager, zweireihig, Stahlkäfig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064962,
+        "product_code": "6007",
+        "full_designation": "6007-2RS1/C3GJN SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 35,
+        "source_row": {
+            "Art.Nr.": 1064962,
+            "Art.Bez.1": "6007-2RS1/C3GJN",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1066337,
+        "product_code": "6315",
+        "full_designation": "6315-2Z SKF Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1066337,
+            "Art.Bez.1": "6315-2Z",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1066162,
+        "product_code": "6306",
+        "full_designation": "6306-2Z SKF Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1066162,
+            "Art.Bez.1": "6306-2Z",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1062940,
+        "product_code": "2206",
+        "full_designation": "2206 E-2RS1TN9 SKF Pendelkugellager, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "22",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1062940,
+            "Art.Bez.1": "2206 E-2RS1TN9",
+            "Art.Bez.2": "SKF Pendelkugellager, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1064942,
+        "product_code": "6006",
+        "full_designation": "6006-2RS1 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1064942,
+            "Art.Bez.1": "6006-2RS1",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [
+            {
+                "D": 55,
+                "B": 13,
+                "C": 13.3,
+                "C0": 8.3,
+                "weight": 0.116
+            },
+            {
+                "D": 62,
+                "B": 16,
+                "C": 19.5,
+                "C0": 11.2,
+                "weight": 0.199
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 28.1,
+                "C0": 16.0,
+                "weight": 0.349
+            },
+            {
+                "D": 90,
+                "B": 23,
+                "C": 43.6,
+                "C0": 25.0,
+                "weight": 0.7
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1108284,
+        "product_code": "51117",
+        "full_designation": "51117 FAG Axial-Rillenkugellager, einseitig wirkend",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1108284,
+            "Art.Bez.1": 51117,
+            "Art.Bez.2": "FAG Axial-Rillenkugellager, einseitig wirkend"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1110662,
+        "product_code": "6016",
+        "full_designation": "6016 M-C3 nan",
+        "manufacturer": "Unknown",
+        "series": "60",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1110662,
+            "Art.Bez.1": "6016 M-C3",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1115423,
+        "product_code": "",
+        "full_designation": "608-2RS FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1115423,
+            "Art.Bez.1": "608-2RS",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1065488,
+        "product_code": "6202",
+        "full_designation": "6202-2Z SKF Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1065488,
+            "Art.Bez.1": "6202-2Z",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1081093,
+        "product_code": "3304",
+        "full_designation": "3304-B-2Z-TVH FAG Schrägkugellager mit Spaltdichtung, zweireihig",
+        "manufacturer": "FAG",
+        "series": "33",
+        "bore_mm": 20,
+        "source_row": {
+            "Art.Nr.": 1081093,
+            "Art.Bez.1": "3304-B-2Z-TVH",
+            "Art.Bez.2": "FAG Schrägkugellager mit Spaltdichtung, zweireihig"
+        },
+        "comparison_products": [
+            {
+                "D": 42,
+                "B": 12,
+                "C": 9.36,
+                "C0": 4.75,
+                "weight": 0.069
+            },
+            {
+                "D": 47,
+                "B": 14,
+                "C": 12.7,
+                "C0": 6.55,
+                "weight": 0.106
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 15.9,
+                "C0": 7.8,
+                "weight": 0.144
+            },
+            {
+                "D": 72,
+                "B": 19,
+                "C": 30.7,
+                "C0": 15.9,
+                "weight": 0.37
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1084782,
+        "product_code": "",
+        "full_designation": "PSHE25-XL-N INA Stehlager-Gehäuseeinheit,",
+        "manufacturer": "INA",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1084782,
+            "Art.Bez.1": "PSHE25-XL-N",
+            "Art.Bez.2": "INA Stehlager-Gehäuseeinheit,"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1099681,
+        "product_code": "6002",
+        "full_designation": "6002-C-HRS FAG Rillenkugellager mit einer Dichtscheibe, einreihig",
+        "manufacturer": "FAG",
+        "series": "60",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1099681,
+            "Art.Bez.1": "6002-C-HRS",
+            "Art.Bez.2": "FAG Rillenkugellager mit einer Dichtscheibe, einreihig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1232593,
+        "product_code": "3541",
+        "full_designation": "RB-16/G80 1.3541/1.4034 nan",
+        "manufacturer": "Unknown",
+        "series": "35",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1232593,
+            "Art.Bez.1": "RB-16/G80 1.3541/1.4034",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1218081,
+        "product_code": "CES206",
+        "full_designation": "CES206 SNR Einsatz",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1218081,
+            "Art.Bez.1": "CES206",
+            "Art.Bez.2": "SNR Einsatz"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1210043,
+        "product_code": "",
+        "full_designation": "608-2Z nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1210043,
+            "Art.Bez.1": "608-2Z",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1142638,
+        "product_code": "6205",
+        "full_designation": "FREILAUF baugleich ZZ 6205 M nan",
+        "manufacturer": "Unknown",
+        "series": "62",
+        "bore_mm": 25,
+        "source_row": {
+            "Art.Nr.": 1142638,
+            "Art.Bez.1": "FREILAUF baugleich ZZ 6205 M",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [
+            {
+                "D": 47,
+                "B": 12,
+                "C": 10.0,
+                "C0": 5.4,
+                "weight": 0.08
+            },
+            {
+                "D": 52,
+                "B": 15,
+                "C": 14.0,
+                "C0": 7.8,
+                "weight": 0.128
+            },
+            {
+                "D": 62,
+                "B": 17,
+                "C": 22.5,
+                "C0": 11.6,
+                "weight": 0.232
+            },
+            {
+                "D": 80,
+                "B": 21,
+                "C": 36.4,
+                "C0": 20.4,
+                "weight": 0.51
+            }
+        ],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1232608,
+        "product_code": "",
+        "full_designation": "LM104949/LM104911 NTN Kegelrollenlager",
+        "manufacturer": "NTN",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1232608,
+            "Art.Bez.1": "LM104949/LM104911",
+            "Art.Bez.2": "NTN Kegelrollenlager"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1232607,
+        "product_code": "",
+        "full_designation": "LM104912 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1232607,
+            "Art.Bez.1": "LM104912",
+            "Art.Bez.2": NaN
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1105894,
+        "product_code": "AS2542",
+        "full_designation": "AS2542 INA Axiallagerscheibe",
+        "manufacturer": "INA",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1105894,
+            "Art.Bez.1": "AS2542",
+            "Art.Bez.2": "INA Axiallagerscheibe"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1232569,
+        "product_code": "NJ313",
+        "full_designation": "NJ313-E-XL-TVP2-C4 FAG Zylinderrollenlager mit Käfig",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1232569,
+            "Art.Bez.1": "NJ313-E-XL-TVP2-C4",
+            "Art.Bez.2": "FAG Zylinderrollenlager mit Käfig"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    },
+    {
+        "article_number": 1102915,
+        "product_code": "6201",
+        "full_designation": "6201-C-2Z FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 12,
+        "source_row": {
+            "Art.Nr.": 1102915,
+            "Art.Bez.1": "6201-C-2Z",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        },
+        "comparison_products": [],
+        "faqs": [
+            {
+                "question": "Welche Einbautoleranzen gelten für dieses Lager?",
+                "answer": "Für Standardanwendungen werden für die Welle eine k6- und für das Gehäuse eine H7-Passung empfohlen."
+            },
+            {
+                "question": "Ist dieses Lager für hohe Drehzahlen geeignet?",
+                "answer": "Die Grenzdrehzahl hängt von der Schmierung und den Betriebsbedingungen ab. Bitte prüfen Sie das technische Datenblatt."
+            },
+            {
+                "question": "Kann dieses Lager nachgeschmiert werden?",
+                "answer": "Lager mit beidseitigen Dichtungen (z.B. 2RSH, 2Z) sind in der Regel auf Lebensdauer geschmiert und wartungsfrei."
+            },
+            {
+                "question": "Was bedeutet die Nachsetzzeichen C3?",
+                "answer": "C3 steht für eine erhöhte radiale Lagerluft, die bei höheren Betriebstemperaturen oder bei festen Passungen beider Ringe notwendig ist, um thermische Ausdehnung zu kompensieren."
+            },
+            {
+                "question": "Wie wird die Lebensdauer des Lagers berechnet?",
+                "answer": "Die nominelle Lebensdauer L10 wird basierend auf der dynamischen Tragzahl (C) und der äquivalenten dynamischen Belastung (P) berechnet."
+            }
+        ]
+    }
+]

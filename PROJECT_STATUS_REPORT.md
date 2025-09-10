@@ -10,7 +10,7 @@ Automatisierte Generierung von SEO-optimierten Webshop-Texten basierend auf Exce
 ## 👥 Team-Zusammensetzung
 
 ### Management-Ebene (✅ Erstellt)
-- **Lead Developer Coordinator** - Technische Orchestrierung
+- **Lead Developer Coordinator** - Technische Orchestrieruverjang
 - **Project Manager Coordinator** - Strategische Überwachung  
 - **Debugger Specialist** - Fehleranalyse & Troubleshooting
 

@@ -1,0 +1,71 @@
+{
+  "article": "6203-2RSH",
+  "series": "62",
+  "size": "03",
+  "bore_mm": 17,
+  "outer_diameter_mm": 40,
+  "width_mm": 12,
+  "variant": "2RSH",
+  "type": "deep_groove_ball_bearing",
+  "manufacturer_pattern": "generic",
+  "features": {
+    "sealing": "2RSH - beidseitige verstärkte Gummidichtung",
+    "clearance": "CN (Normal)",
+    "cage": "steel_stamped",
+    "grease_filling": "standard",
+    "temperature_range": "-30°C bis +110°C"
+  },
+  "technical_specs": {
+    "dynamic_load_rating": "9.56 kN",
+    "static_load_rating": "4.75 kN",
+    "limiting_speed_grease": "17000 rpm",
+    "weight": "0.051 kg"
+  },
+  "variants_same_bore": [
+    {
+      "designation": "6003",
+      "series": "60",
+      "description": "extra leichte Serie"
+    },
+    {
+      "designation": "6203", 
+      "series": "62",
+      "description": "leichte Serie (aktuell)"
+    },
+    {
+      "designation": "6303",
+      "series": "63", 
+      "description": "mittlere Serie"
+    },
+    {
+      "designation": "6403",
+      "series": "64",
+      "description": "schwere Serie"
+    }
+  ],
+  "applications": [
+    "Elektromotoren",
+    "Getriebe",
+    "Pumpen",
+    "Ventilatoren",
+    "Haushaltsgeräte"
+  ],
+  "advantages": [
+    "Wartungsfreie Schmierung durch Dichtungen",
+    "Schutz vor Verschmutzung",
+    "Standardisierte Abmessungen",
+    "Hohe Verfügbarkeit"
+  ],
+  "product_group": "Rillenkugellager",
+  "iso_designation": "6203-2RS",
+  "din_designation": "6203-2RSH",
+  "timestamp": "2025-01-28T12:00:00Z",
+  "stage": 1,
+  "confidence": 100,
+  "analysis_notes": {
+    "series_identification": "62 = leichte Reihe nach DIN 625",
+    "size_coding": "03 entspricht 17mm Bohrung nach ISO-Standard",
+    "sealing_code": "2RSH = beidseitige verstärkte Gummidichtung (Schaeffler-Notation)",
+    "bearing_type": "Einreihiges Rillenkugellager für radiale und begrenzte axiale Belastung"
+  }
+}

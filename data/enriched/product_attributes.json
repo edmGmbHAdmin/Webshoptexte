@@ -678,5 +678,35 @@
         "Artikelnr": 1100035,
         "Merkmal": "Grenzdrehzahl",
         "Ausprägung": "3550 U/min"
+    },
+    {
+        "Artikelnr": 1065196,
+        "Merkmal": "Bohrung",
+        "Ausprägung": "8 mm"
+    },
+    {
+        "Artikelnr": 1065196,
+        "Merkmal": "Außendurchmesser",
+        "Ausprägung": "22 mm"
+    },
+    {
+        "Artikelnr": 1065196,
+        "Merkmal": "Breite",
+        "Ausprägung": "7 mm"
+    },
+    {
+        "Artikelnr": 1065196,
+        "Merkmal": "Dynamische Tragzahl (C)",
+        "Ausprägung": "3.45"
+    },
+    {
+        "Artikelnr": 1065196,
+        "Merkmal": "Statische Tragzahl (C₀)",
+        "Ausprägung": "1.37"
+    },
+    {
+        "Artikelnr": 1065196,
+        "Merkmal": "Grenzdrehzahl",
+        "Ausprägung": "22000 U/min"
     }
 ]

@@ -1,0 +1,19 @@
+{
+  "article_number": 1065196,
+  "designation": "608-2RSH",
+  "manufacturer": "SKF",
+  "scraped_at": "2025-08-28T11:38:47.145869",
+  "dimensions": {
+    "d_mm": 8.0,
+    "D_mm": 22.0,
+    "B_mm": 7.0
+  },
+  "ratings": {
+    "C_kN": 3.45,
+    "C0_kN": 1.37
+  },
+  "speeds": {
+    "limiting_rpm": 22000.0
+  },
+  "source": "https://www.skf.com/de/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-608-2RSH"
+}

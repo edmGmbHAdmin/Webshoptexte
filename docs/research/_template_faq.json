@@ -1,0 +1,18 @@
+{
+  "sku": "<SKU>",
+  "title": "<Bezeichnung>",
+  "date": "YYYY-MM-DD",
+  "author": "<Name>",
+  "queries": ["<query-1>", "<query-2>"],
+  "autosuggest": {
+    "google": ["<thema>", "<thema>"] ,
+    "bing": ["<thema>"]
+  },
+  "paa": ["<thema>", "<thema>"] ,
+  "edm_insights": ["<kundenfrage>"] ,
+  "topics": ["<kandidat-1>", "<kandidat-2>"] ,
+  "selected_faq": [
+    {"q": "<Frage als vollständiger Satz>", "a": "<neutrale Antwort – Fakten/Zahlen nur aus central-cache>"}
+  ]
+}
+

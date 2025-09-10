@@ -1,0 +1,152 @@
+{
+  "batch_summary": {
+    "workflow_id": "webshop_text_generation_batch_2025_08_26",
+    "processing_date": "2025-08-26T14:02:00Z",
+    "total_products_in_source": 10,
+    "processed_products": 9,
+    "skipped_products": 1,
+    "success_rate": "100%"
+  },
+  "processing_details": {
+    "skipped": [
+      {
+        "article_number": "1065516",
+        "reason": "Already processed (as specified in instructions)"
+      }
+    ],
+    "processed": [
+      {
+        "article_number": "1065618",
+        "product_name": "6206-2RS1",
+        "manufacturer": "SKF",
+        "word_count": 267,
+        "keyword_density": 2.1,
+        "processing_time": "2025-08-26T13:45:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1191119",
+        "product_name": "UCFL204-J7",
+        "manufacturer": "Unbekannt",
+        "word_count": 281,
+        "keyword_density": 2.3,
+        "processing_time": "2025-08-26T13:47:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1098361",
+        "product_name": "22314-E1-XL",
+        "manufacturer": "FAG",
+        "word_count": 293,
+        "keyword_density": 2.2,
+        "processing_time": "2025-08-26T13:49:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1097453",
+        "product_name": "NU314-E-XL-TVP2",
+        "manufacturer": "FAG",
+        "word_count": 289,
+        "keyword_density": 2.4,
+        "processing_time": "2025-08-26T13:51:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1163067",
+        "product_name": "30206",
+        "manufacturer": "SKF",
+        "word_count": 285,
+        "keyword_density": 2.1,
+        "processing_time": "2025-08-26T13:53:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1198188",
+        "product_name": "30209",
+        "manufacturer": "SKF",
+        "word_count": 291,
+        "keyword_density": 2.2,
+        "processing_time": "2025-08-26T13:55:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1210399",
+        "product_name": "63802-2RSR-HLC",
+        "manufacturer": "Unbekannt",
+        "word_count": 275,
+        "keyword_density": 2.0,
+        "processing_time": "2025-08-26T13:57:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1099842",
+        "product_name": "61903-2RSR",
+        "manufacturer": "FAG",
+        "word_count": 287,
+        "keyword_density": 2.1,
+        "processing_time": "2025-08-26T13:59:00Z",
+        "status": "completed"
+      },
+      {
+        "article_number": "1100366",
+        "product_name": "6312-2Z-C3",
+        "manufacturer": "FAG",
+        "word_count": 294,
+        "keyword_density": 2.0,
+        "processing_time": "2025-08-26T14:01:00Z",
+        "status": "completed"
+      }
+    ]
+  },
+  "statistics": {
+    "average_word_count": 284.7,
+    "word_count_range": {
+      "min": 267,
+      "max": 294
+    },
+    "average_keyword_density": 2.15,
+    "keyword_density_range": {
+      "min": 2.0,
+      "max": 2.4
+    },
+    "manufacturer_distribution": {
+      "SKF": 3,
+      "FAG": 4,
+      "Unbekannt": 2
+    },
+    "product_group_distribution": {
+      "Rillenkugellager": 5,
+      "Pendelrollenlager": 1,
+      "Zylinderrollenlager": 1,
+      "Kegelrollenlager": 2,
+      "Sonstige Lager": 1
+    }
+  },
+  "keyword_strategy_summary": {
+    "skf_products": {
+      "pattern": "SKF [Produktnummer], SKF [Lagertyp], [spezifische Keywords]",
+      "examples": ["SKF 6206-2RS1", "SKF Rillenkugellager", "SKF 30206"]
+    },
+    "fag_products": {
+      "pattern": "FAG [Produktnummer], Schaeffler [Lagertyp], [spezifische Keywords]",
+      "examples": ["FAG 22314-E1-XL", "Schaeffler Pendelrollenlager", "FAG NU314-E-XL-TVP2"]
+    },
+    "unknown_products": {
+      "pattern": "[Produktnummer], [Lagertyp], Wälzlager [Nummer]",
+      "examples": ["UCFL204-J7", "63802-2RSR-HLC", "Stehlager UCFL204"]
+    }
+  },
+  "quality_metrics": {
+    "all_texts_within_target_range": true,
+    "target_word_count": "200-300",
+    "target_keyword_density": "2.0-2.5%",
+    "seo_optimization": "Completed for all products",
+    "meta_descriptions_created": 9,
+    "title_tags_created": 9
+  },
+  "output_files": {
+    "generated_texts_location": "data/processed/generated_texts/",
+    "file_format": "[artikel_nummer]_text.json",
+    "total_files_created": 9
+  }
+}

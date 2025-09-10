@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "source_agent": "dimension-provider",
+    "timestamp": "2025-01-28T14:00:00Z",
+    "version": "1.0.0",
+    "source_article": "6203-2RSH",
+    "bore_group": "17mm"
+  },
+  "data": {
+    "current_bearing": {
+      "model": "6203",
+      "full_designation": "6203-2RSH",
+      "dimensions": {
+        "d": 17,
+        "D": 40,
+        "B": 12
+      },
+      "load_ratings": {
+        "C": 9.56,
+        "C0": 4.75
+      },
+      "weight": 0.065,
+      "series_info": {
+        "code": "62",
+        "name": "Leichte Reihe",
+        "typical_use": "Standardanwendungen, ausgewogen"
+      }
+    },
+    "comparison_bearings": [
+      {
+        "model": "6003",
+        "series": "60",
+        "series_name": "Extra leichte Reihe",
+        "dimensions": {
+          "d": 17,
+          "D": 35,
+          "B": 10
+        },
+        "load_ratings": {
+          "C": 6.00,
+          "C0": 2.85
+        },
+        "weight": 0.039,
+        "typical_use": "Hohe Drehzahlen, geringe Lasten",
+        "comparison_notes": {
+          "size": "kompakter (D-5mm, B-2mm)",
+          "load_capacity": "geringer (-37% C, -40% C0)",
+          "weight": "leichter (-40%)",
+          "application": "Für höhere Drehzahlen bei geringeren Lasten"
+        }
+      },
+      {
+        "model": "6303",
+        "series": "63", 
+        "series_name": "Mittlere Reihe",
+        "dimensions": {
+          "d": 17,
+          "D": 47,
+          "B": 14
+        },
+        "load_ratings": {
+          "C": 13.50,
+          "C0": 6.55
+        },
+        "weight": 0.115,
+        "typical_use": "Höhere Radiallasten",
+        "comparison_notes": {
+          "size": "größer (D+7mm, B+2mm)",
+          "load_capacity": "höher (+41% C, +38% C0)",
+          "weight": "schwerer (+77%)",
+          "application": "Für höhere Radialbelastungen"
+        }
+      },
+      {
+        "model": "6403",
+        "series": "64",
+        "series_name": "Schwere Reihe", 
+        "dimensions": {
+          "d": 17,
+          "D": 62,
+          "B": 17
+        },
+        "load_ratings": {
+          "C": 21.60,
+          "C0": 11.20
+        },
+        "weight": 0.232,
+        "typical_use": "Hohe Radiallasten, niedrige Drehzahlen",
+        "comparison_notes": {
+          "size": "deutlich größer (D+22mm, B+5mm)",
+          "load_capacity": "sehr hoch (+126% C, +136% C0)",
+          "weight": "deutlich schwerer (+257%)",
+          "application": "Für sehr hohe Lasten bei niedrigeren Drehzahlen"
+        }
+      }
+    ],
+    "dimensional_analysis": {
+      "bore_diameter": {
+        "value": 17,
+        "unit": "mm",
+        "tolerance_class": "ISO Klasse 6 (Standard)",
+        "fit_recommendations": {
+          "shaft": "h6 (Normalpassung)",
+          "housing": "H7 (Normalpassung)"
+        }
+      },
+      "series_progression": {
+        "60_series": "kompakteste Bauform",
+        "62_series": "Standard-Bauform (optimal für die meisten Anwendungen)",
+        "63_series": "verstärkte Bauform für höhere Lasten",
+        "64_series": "schwerste Bauform für maximale Tragfähigkeit"
+      },
+      "selection_criteria": {
+        "space_limited": "6003 wählen",
+        "standard_application": "6203 optimal",
+        "high_loads": "6303 oder 6403 je nach Platzverhältnissen",
+        "high_speed": "6003 bevorzugen",
+        "heavy_duty": "6403 für maximale Belastbarkeit"
+      }
+    },
+    "interchangeability": {
+      "direct_replacement": [
+        "SKF 6203-2RSH",
+        "FAG 6203-2RSR",
+        "NSK 6203-2RS",
+        "NTN 6203-2RS",
+        "TIMKEN 6203-2RS"
+      ],
+      "mounting_considerations": {
+        "shaft_shoulder": "mindestens D1 ≥ 23mm",
+        "housing_shoulder": "mindestens D2 ≤ 34mm",
+        "minimum_fillet_radius": "r = 1.0mm"
+      }
+    }
+  }
+}

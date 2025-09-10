@@ -1,0 +1,61 @@
+{
+  "sku": "22216_EK_C3",
+  "title": "SKF 22216 EK/C3 – Pendelrollenlager",
+  "date": "2025-08-29",
+  "author": "EDM",
+  "queries": [
+    "22216 EK/C3 Lager",
+    "Pendelrollenlager C3 wann nötig",
+    "kegeliger Sitz 1:12 Spannhülse",
+    "Pendelrollenlager Selbstausrichtung Vorteil"
+  ],
+  "autosuggest": {
+    "google": [
+      "C3 vs CN (Lagerspiel)",
+      "kegeliger Sitz Montage",
+      "Spann-/Abziehhülse Auswahl",
+      "Selbstausrichtung Wirkung",
+      "Nachschmierung Intervalle"
+    ],
+    "bing": [
+      "Drehzahl vs. Tragzahl",
+      "Einsatzfelder Schwerlast",
+      "Käfigarten Bedeutung"
+    ]
+  },
+  "paa": [
+    "Wann wird C3 statt CN verwendet?",
+    "Was bedeutet kegeliger Sitz 1:12?",
+    "Muss ein Pendelrollenlager nachgeschmiert werden?",
+    "Was bringt die Selbstausrichtung?"
+  ],
+  "edm_insights": [
+    "Auswahl Spann-/Abziehhülse (H/AH)",
+    "Lagerspiel bei festen Passungen/Temperatur"
+  ],
+  "topics": [
+    "Lagerspiel CN vs C3",
+    "Kegel 1:12 & Montage",
+    "Nachschmierung",
+    "Selbstausrichtung"
+  ],
+  "selected_faq": [
+    {
+      "q": "Wann wird CN und wann C3 bei Pendelrollenlagern verwendet?",
+      "a": "CN für normale Bedingungen; C3 bei erwarteter Temperaturausdehnung oder festen Passungen, damit Betriebsspiel erhalten bleibt."
+    },
+    {
+      "q": "Wofür steht die Kennzeichnung EK und was bedeutet 1:12?",
+      "a": "EK kennzeichnet den Blech‑Käfig; 1:12 bezeichnet die kegelige Bohrung, die die Montage/Justage über Spann‑/Abziehhülse ermöglicht."
+    },
+    {
+      "q": "Ist diese Ausführung wartungsarm oder für die Nachschmierung ausgelegt?",
+      "a": "Diese Ausführung ist für Nachschmierung vorgesehen; Intervalle und Fettart richten sich nach den Einsatzbedingungen."
+    },
+    {
+      "q": "Wie wirkt sich die Selbstausrichtung aus?",
+      "a": "Die sphärische Außenringlaufbahn kompensiert Fluchtungsfehler/Wellendurchbiegung und reduziert Folgelasten an der Lagerstelle."
+    }
+  ]
+}
+

@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "rules": {
+    "structure": {
+      "must_start_with_h2": true,
+      "forbidden_tags": ["h1", "style"],
+      "forbidden_attributes": ["style", "onclick", "onload"],
+      "required_sections": [
+        "product-intro",
+        "technical-data",
+        "series-comparison",
+        "faq-section"
+      ]
+    },
+    "content": {
+      "word_count": {"min": 400, "max": 600},
+      "faq_count": {"min": 7, "max": 10},
+      "series_table_rule": "only_same_bore",
+      "technical_data_required": [
+        "article_number",
+        "dimensions",
+        "seal_type",
+        "load_ratings",
+        "speed_limit",
+        "temperature_range"
+      ]
+    },
+    "language": {
+      "forbidden_marketing_terms": [
+        "hochwertig", "optimal", "perfekt", "bewährt", "zuverlässig",
+        "exzellent", "premium", "beste", "führend", "marktführer",
+        "unschlagbar", "einzigartig", "revolutionär", "innovativ"
+      ],
+      "required_precision": [
+        "measurements_with_units",
+        "iso_standards_referenced",
+        "tolerance_values_specified"
+      ]
+    },
+    "quality_scoring": {
+      "structure": {"weight": 30, "pass_threshold": 27},
+      "completeness": {"weight": 30, "pass_threshold": 27},
+      "language": {"weight": 20, "pass_threshold": 18},
+      "technical": {"weight": 20, "pass_threshold": 18},
+      "total_pass_threshold": 90
+    }
+  },
+  "auto_corrections": {
+    "encoding": {
+      "detect": ["Ã¼", "Ã¤", "Ã¶", "ÃŸ", "Ã„", "Ã–", "Ãœ"],
+      "replace": ["ü", "ä", "ö", "ß", "Ä", "Ö", "Ü"]
+    },
+    "formatting": {
+      "strip_style_attributes": true,
+      "normalize_whitespace": true,
+      "fix_html_entities": true
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "last_update": "2025-01-28",
+  "bore_groups": {
+    "10": {
+      "bearings": {
+        "6000": {"D": 26, "B": 8, "C": 4.75, "C0": 1.96, "speed_oil": 32000, "speed_grease": 26000},
+        "6200": {"D": 30, "B": 9, "C": 5.07, "C0": 2.36, "speed_oil": 28000, "speed_grease": 22000},
+        "6300": {"D": 35, "B": 11, "C": 8.52, "C0": 3.75, "speed_oil": 24000, "speed_grease": 19000}
+      }
+    },
+    "12": {
+      "bearings": {
+        "6001": {"D": 28, "B": 8, "C": 5.07, "C0": 2.36, "speed_oil": 30000, "speed_grease": 24000},
+        "6201": {"D": 32, "B": 10, "C": 6.89, "C0": 3.10, "speed_oil": 26000, "speed_grease": 20000},
+        "6301": {"D": 37, "B": 12, "C": 9.75, "C0": 4.50, "speed_oil": 22000, "speed_grease": 18000}
+      }
+    },
+    "15": {
+      "bearings": {
+        "6002": {"D": 32, "B": 9, "C": 5.59, "C0": 2.85, "speed_oil": 28000, "speed_grease": 22000},
+        "6202": {"D": 35, "B": 11, "C": 7.80, "C0": 3.75, "speed_oil": 24000, "speed_grease": 19000},
+        "6302": {"D": 42, "B": 13, "C": 11.40, "C0": 5.40, "speed_oil": 20000, "speed_grease": 17000}
+      }
+    },
+    "17": {
+      "bearings": {
+        "6003": {"D": 35, "B": 10, "C": 6.00, "C0": 2.85, "speed_oil": 26000, "speed_grease": 22000},
+        "6203": {"D": 40, "B": 12, "C": 9.56, "C0": 4.75, "speed_oil": 22000, "speed_grease": 18000},
+        "6303": {"D": 47, "B": 14, "C": 13.50, "C0": 6.55, "speed_oil": 19000, "speed_grease": 15000},
+        "6403": {"D": 62, "B": 17, "C": 21.60, "C0": 11.20, "speed_oil": 15000, "speed_grease": 12000}
+      }
+    },
+    "20": {
+      "bearings": {
+        "6004": {"D": 42, "B": 12, "C": 9.36, "C0": 4.75, "speed_oil": 20000, "speed_grease": 17000},
+        "6204": {"D": 47, "B": 14, "C": 12.70, "C0": 6.55, "speed_oil": 18000, "speed_grease": 15000},
+        "6304": {"D": 52, "B": 15, "C": 15.90, "C0": 7.80, "speed_oil": 17000, "speed_grease": 14000},
+        "6404": {"D": 72, "B": 19, "C": 30.70, "C0": 15.90, "speed_oil": 13000, "speed_grease": 10000}
+      }
+    },
+    "25": {
+      "bearings": {
+        "6005": {"D": 47, "B": 12, "C": 10.00, "C0": 5.40, "speed_oil": 17000, "speed_grease": 14000},
+        "6205": {"D": 52, "B": 15, "C": 14.00, "C0": 7.80, "speed_oil": 15000, "speed_grease": 13000},
+        "6305": {"D": 62, "B": 17, "C": 20.30, "C0": 11.60, "speed_oil": 14000, "speed_grease": 11000},
+        "6405": {"D": 80, "B": 21, "C": 36.40, "C0": 20.40, "speed_oil": 11000, "speed_grease": 9000}
+      }
+    },
+    "30": {
+      "bearings": {
+        "6006": {"D": 55, "B": 13, "C": 13.30, "C0": 8.30, "speed_oil": 15000, "speed_grease": 12000},
+        "6206": {"D": 62, "B": 16, "C": 19.50, "C0": 11.20, "speed_oil": 13000, "speed_grease": 11000},
+        "6306": {"D": 72, "B": 19, "C": 28.10, "C0": 16.00, "speed_oil": 12000, "speed_grease": 9500},
+        "6406": {"D": 90, "B": 23, "C": 43.60, "C0": 25.00, "speed_oil": 9500, "speed_grease": 8000}
+      }
+    }
+  },
+  "seal_types": {
+    "2RS": {"friction_factor": 1.3, "speed_reduction": 0.75, "protection": "IP54"},
+    "2RSH": {"friction_factor": 1.2, "speed_reduction": 0.85, "protection": "IP54"},
+    "2RZ": {"friction_factor": 1.1, "speed_reduction": 0.90, "protection": "IP52"},
+    "2Z": {"friction_factor": 1.05, "speed_reduction": 0.95, "protection": "IP52"},
+    "open": {"friction_factor": 1.0, "speed_reduction": 1.0, "protection": "none"}
+  },
+  "clearances": {
+    "CN": {"min": 0.008, "max": 0.028, "temp_range": "-30 to 70"},
+    "C3": {"min": 0.018, "max": 0.036, "temp_range": "50 to 120"},
+    "C4": {"min": 0.028, "max": 0.046, "temp_range": "100 to 150"}
+  }
+}

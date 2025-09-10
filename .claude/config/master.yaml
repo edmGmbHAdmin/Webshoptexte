@@ -1,0 +1,101 @@
+version: "3.0"
+created: "2025-01-28"
+
+behavior:
+  # Recherche-Verhalten
+  always_research_first: true
+  min_research_for_unknown: 3
+  verify_before_create: true
+  check_existing_files: true
+  
+  # Arbeitsweise
+  incremental_changes: true
+  explain_before_execute: true
+  test_before_production: true
+  backup_before_overwrite: true
+  
+  # Interaktion
+  ask_when_uncertain: true
+  confirm_destructive_ops: true
+  provide_alternatives: true
+  show_progress: true
+
+defaults:
+  # Agent-Einstellungen
+  agent_model: "sonnet"
+  agent_timeout: 30
+  max_retries: 3
+  
+  # Datei-Standards  
+  encoding: "utf-8"
+  line_endings: "lf"
+  indent_size: 2
+  max_line_length: 120
+  
+  # Output-Formate
+  json_pretty_print: true
+  markdown_toc: true
+  include_timestamps: true
+
+safety:
+  # Geschützte Bereiche
+  protected_patterns:
+    - ".git/**"
+    - "node_modules/**"
+    - ".env*"
+    - "*.key"
+    - "*.pem"
+    - ".claude/backup/**"
+  
+  # Bestätigung erforderlich
+  require_confirmation:
+    - "rm -rf"
+    - "git push --force"
+    - "DROP TABLE"
+    - "> /dev/null"
+  
+  # Limits
+  max_file_size_mb: 10
+  max_files_per_operation: 100
+  max_recursion_depth: 5
+
+research:
+  # Such-Strategien
+  search_engines:
+    - "web_search"
+    - "documentation"
+    - "stackoverflow"
+    - "github"
+  
+  # Validierung
+  verify_technical_details: true
+  cross_reference_sources: true
+  prefer_official_docs: true
+  check_publication_date: true
+
+logging:
+  # Log-Level
+  level: "info"  # debug, info, warn, error
+  
+  # Log-Ziele
+  destinations:
+    - ".claude/logs/session.log"
+    - ".claude/logs/errors.log"
+  
+  # Rotation
+  max_size_mb: 50
+  max_files: 10
+  compress_old: true
+
+performance:
+  # Caching
+  enable_cache: true
+  cache_ttl_hours: 24
+  
+  # Parallelität
+  max_parallel_operations: 5
+  batch_size: 10
+  
+  # Optimierungen
+  lazy_loading: true
+  incremental_processing: true

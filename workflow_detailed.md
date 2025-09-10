@@ -49,13 +49,26 @@
 
 2.  **Generate Product-Specific HTML:**
     *   For each individual product in the series:
-        *   Create a new HTML file named `output/html/[Artikelnr].html`.
+        *   Create a new HTML file named `output/html/[Hersteller]_[Bezeichnung].html`.
         *   Start the HTML with the `<h2>` title, including manufacturer, product name, and dimensions.
         *   Insert the common series-level introduction.
         *   Create the `<h3>Technische Daten</h3>` section. Populate the list with the specific, verified attributes for that product from `data/enriched/product_attributes.json`. **Only include attributes that are relevant to the product type.**
-        *   Create the `<h3>Vergleichbare Produkte</h3>` table. Include other products from the same series with the same bore diameter, highlighting the key differences.
+        *   Create the `<h3>Vergleichbare Produkte</h3>` table. **(See "Comparison Table Logic" below for detailed rules.)**
         *   Insert the common series-level FAQs.
         *   Ensure the final HTML is clean, well-formatted, and contains no `style` attributes.
+
+### Comparison Table Logic
+
+To ensure meaningful comparisons, follow these rules for populating the "Vergleichbare Produkte" table:
+
+1.  **Primary Filter: Identical Bore Diameter:** Only include products with the exact same `bore_mm` as the current product.
+2.  **Secondary Filter: Same Bearing Type:** Only include products of the same general bearing type (e.g., Rillenkugellager, Pendelrollenlager, Tonnenlager). This is determined by the `series` (e.g., 60xx, 62xx, 63xx, 64xx for Rillenkugellager; 213xx, 222xx, 223xx for Pendelrollenlager; 20xxx for Tonnenlager).
+3.  **Tertiary Filter: Related Series (Same Type, Different Load/Design):**
+    *   **For Rillenkugellager (Deep Groove Ball Bearings):** Compare across series 60xx, 62xx, 63xx, 64xx. These series often represent different load capacities or design variations for the same bore.
+    *   **For Pendelrollenlager (Spherical Roller Bearings):** Compare across series 213xx, 222xx, 223xx.
+    *   **For Tonnenlager (Barrel Roller Bearings):** Compare across series 20xxx.
+4.  **Highlight Key Differences:** For each comparable product, clearly list the `Außen-Ø`, `Breite`, `Tragzahl C`, `Bohrung` (if different from current product's bore type, e.g., cylindrical vs. tapered), and `Käfig` material. Focus on measurable technical differences, not subjective qualities.
+5.  **Data Source:** Use the `products_classified_all.json` file as the primary source for identifying comparable products. Technical data for these products should be retrieved from the cache or web search as per Phase 2.
 
 **Phase 4: Final Quality Assurance**
 

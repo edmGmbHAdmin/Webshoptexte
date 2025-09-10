@@ -1,0 +1,32 @@
+# Environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# Coverage & test reports
+.coverage*
+coverage.xml
+htmlcov/
+coverage-html/
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Project artifacts
+output/
+central-cache/
+logs/
+*.log
+

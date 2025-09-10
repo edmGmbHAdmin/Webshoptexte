@@ -3,14 +3,15 @@
 ## 📋 Inhaltsverzeichnis
 
 1. [Projektübersicht](#projektübersicht)
-2. [Coding Standards](#coding-standards)
-3. [Naming Conventions](#naming-conventions)
-4. [Prompt Formate](#prompt-formate)
-5. [Agentenzuständigkeiten](#agentenzuständigkeiten)
-6. [Excel-Workflow Guidelines](#excel-workflow-guidelines)
-7. [SEO & Keyword Guidelines](#seo--keyword-guidelines)
-8. [Kommunikationsprotokolle](#kommunikationsprotokolle)
-9. [Qualitätssicherung](#qualitätssicherung)
+2. [Registrierte Agents](#registrierte-agents)
+3. [Coding Standards](#coding-standards)
+4. [Naming Conventions](#naming-conventions)
+5. [Prompt Formate](#prompt-formate)
+6. [Agentenzuständigkeiten](#agentenzuständigkeiten)
+7. [Excel-Workflow Guidelines](#excel-workflow-guidelines)
+8. [SEO & Keyword Guidelines](#seo--keyword-guidelines)
+9. [Kommunikationsprotokolle](#kommunikationsprotokolle)
+10. [Qualitätssicherung](#qualitätssicherung)
 
 ## 📌 Projektübersicht
 
@@ -21,6 +22,80 @@ Das Webshoptexte Generator Projekt ist ein Multi-Agent-System zur automatisierte
 - SEO-Optimierung mit Keyword-Integration
 - Qualitätssicherung durch Review-Prozesse
 - Skalierbare Verarbeitung großer Produktkataloge
+
+## 🤖 Registrierte Agents
+
+### Verfügbare Claude Code Subagents
+
+Die folgenden spezialisierten Agents sind für das Webshoptexte Generator Projekt registriert und verfügbar:
+
+#### 1. **workflow-orchestrator**
+- **Pfad:** `.claude/agents/workflow-orchestrator.md`
+- **Beschreibung:** Master orchestrator für webshop text generation workflow. Koordiniert alle Subagents in der richtigen Sequenz.
+- **Tools:** Read, Write, Bash, Glob, Grep
+- **Model:** sonnet
+- **Verwendung:** Hauptkoordinator für den gesamten Workflow
+
+#### 2. **excel-analyzer**
+- **Pfad:** `.claude/agents/excel-analyzer.md`
+- **Beschreibung:** Analysiert Excel-Dateien mit Produktdaten für die Textgenerierung
+- **Tools:** Read, Write, Bash, Glob
+- **Model:** sonnet
+- **Verwendung:** Verarbeitung von Excel-Eingabedateien
+
+#### 3. **web-scraper**
+- **Pfad:** `.claude/agents/web-scraper.md`
+- **Beschreibung:** Sammelt zusätzliche Produktinformationen von Herstellerseiten und Online-Quellen
+- **Tools:** Read, Write
+- **Model:** sonnet
+- **Verwendung:** Anreicherung von Produktdaten aus Web-Quellen
+
+#### 4. **keyword-researcher**
+- **Pfad:** `.claude/agents/keyword-researcher.md`
+- **Beschreibung:** Recherchiert SEO-Keywords für Produkte und analysiert Suchvolumen und Wettbewerb
+- **Tools:** Read, Write
+- **Model:** sonnet
+- **Verwendung:** SEO-Keyword-Analyse und -Optimierung
+
+#### 5. **text-writer**
+- **Pfad:** `.claude/agents/text-writer.md`
+- **Beschreibung:** Erstellt SEO-optimierte Produktbeschreibungen für deutsche E-Commerce-Shops
+- **Tools:** Read, Write
+- **Model:** sonnet
+- **Verwendung:** Generierung von Produkttexten
+
+#### 6. **text-reviewer**
+- **Pfad:** `.claude/agents/text-reviewer.md`
+- **Beschreibung:** Überprüft generierte Produkttexte auf Qualität, SEO-Optimierung und Faktentreue
+- **Tools:** Read, Write, Glob
+- **Model:** sonnet
+- **Verwendung:** Qualitätssicherung der generierten Texte
+
+### Agent-Aufruf
+
+Um einen spezifischen Agent zu verwenden, nutze das Task-Tool mit dem entsprechenden subagent_type:
+
+```
+Verwende den workflow-orchestrator Agent um den Workflow zu starten
+Nutze den excel-analyzer Agent um die Excel-Datei zu analysieren
+Verwende den keyword-researcher Agent für Keyword-Recherche
+```
+
+### Agent-Verzeichnisstruktur
+
+```
+.claude/
+├── agents/
+│   ├── workflow-orchestrator.md
+│   ├── excel-analyzer.md
+│   ├── web-scraper.md
+│   ├── keyword-researcher.md
+│   ├── text-writer.md
+│   └── text-reviewer.md
+├── config/
+│   └── master.yaml
+└── AGENTS_REGISTRY.md
+```
 
 ## 💻 Coding Standards
 

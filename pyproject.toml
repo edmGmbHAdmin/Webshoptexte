@@ -1,0 +1,77 @@
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+include = "\.(py|pyi)$"
+exclude = [
+  "/\.git/",
+  "/\.venv/",
+  "/central-cache/",
+  "/output/",
+]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+combine_as_imports = true
+force_grid_wrap = 0
+include_trailing_comma = true
+multi_line_output = 3
+skip = [
+  ".venv",
+  "central-cache",
+  "output",
+]
+
+[tool.flake8]
+max-line-length = 100
+extend-ignore = ["E203", "W503"]
+exclude = [
+  ".git",
+  ".venv",
+  "central-cache",
+  "output",
+]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["Webshoptexte_Generator/src"]
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_no_return = true
+no_implicit_optional = true
+disallow_untyped_defs = true
+disallow_any_generics = true
+ignore_missing_imports = true
+exclude = [
+  "tests/",
+  "Webshoptexte_Generator/tests/",
+  "^\.venv/",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = [
+  "tests",
+  "Webshoptexte_Generator/tests",
+]
+python_files = ["test_*.py"]
+addopts = [
+  "-q",
+  "--cov=Webshoptexte_Generator/src",
+  "--cov-report=term-missing",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["Webshoptexte_Generator/src"]
+omit = [
+  "tests/*",
+  "Webshoptexte_Generator/tests/*",
+]
+
+[tool.coverage.report]
+show_missing = true
+skip_empty = true
+fail_under = 80
+

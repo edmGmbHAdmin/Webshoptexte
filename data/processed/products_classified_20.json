@@ -1,0 +1,262 @@
+[
+    {
+        "article_number": 1065516,
+        "product_code": "6203",
+        "full_designation": "6203-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1065516,
+            "Art.Bez.1": "6203-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1065618,
+        "product_code": "6206",
+        "full_designation": "6206-2RS1 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1065618,
+            "Art.Bez.1": "6206-2RS1",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1191119,
+        "product_code": "",
+        "full_designation": "UCFL204-J7 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1191119,
+            "Art.Bez.1": "UCFL204-J7",
+            "Art.Bez.2": NaN
+        }
+    },
+    {
+        "article_number": 1098361,
+        "product_code": "22314",
+        "full_designation": "22314-E1-XL FAG Pendelrollenlager mit zylindrischer Bohrung",
+        "manufacturer": "FAG",
+        "series": "22",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1098361,
+            "Art.Bez.1": "22314-E1-XL",
+            "Art.Bez.2": "FAG Pendelrollenlager mit zylindrischer Bohrung"
+        }
+    },
+    {
+        "article_number": 1097453,
+        "product_code": "NU314",
+        "full_designation": "NU314-E-XL-TVP2 FAG Zylinderrollenlager mit Käfig",
+        "manufacturer": "FAG",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1097453,
+            "Art.Bez.1": "NU314-E-XL-TVP2",
+            "Art.Bez.2": "FAG Zylinderrollenlager mit Käfig"
+        }
+    },
+    {
+        "article_number": 1163067,
+        "product_code": "30206",
+        "full_designation": "30206 SKF metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "SKF",
+        "series": "30",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1163067,
+            "Art.Bez.1": 30206,
+            "Art.Bez.2": "SKF metrisches Kegelrollenlager, einreihig"
+        }
+    },
+    {
+        "article_number": 1198188,
+        "product_code": "30209",
+        "full_designation": "30209 SKF metrisches Kegelrollenlager, einreihig",
+        "manufacturer": "SKF",
+        "series": "30",
+        "bore_mm": 45,
+        "source_row": {
+            "Art.Nr.": 1198188,
+            "Art.Bez.1": 30209,
+            "Art.Bez.2": "SKF metrisches Kegelrollenlager, einreihig"
+        }
+    },
+    {
+        "article_number": 1210399,
+        "product_code": "63802",
+        "full_designation": "63802-2RSR-HLC nan",
+        "manufacturer": "Unknown",
+        "series": "63",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1210399,
+            "Art.Bez.1": "63802-2RSR-HLC",
+            "Art.Bez.2": NaN
+        }
+    },
+    {
+        "article_number": 1099842,
+        "product_code": "61903",
+        "full_designation": "61903-2RSR FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "61",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1099842,
+            "Art.Bez.1": "61903-2RSR",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1100366,
+        "product_code": "6312",
+        "full_designation": "6312-2Z-C3 FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "63",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1100366,
+            "Art.Bez.1": "6312-2Z-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        }
+    },
+    {
+        "article_number": 1066295,
+        "product_code": "6312",
+        "full_designation": "6312-2RS1/C3 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": 60,
+        "source_row": {
+            "Art.Nr.": 1066295,
+            "Art.Bez.1": "6312-2RS1/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1066349,
+        "product_code": "6316",
+        "full_designation": "6316-2RS1/C3 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "63",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1066349,
+            "Art.Bez.1": "6316-2RS1/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1064881,
+        "product_code": "6003",
+        "full_designation": "6003-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 17,
+        "source_row": {
+            "Art.Nr.": 1064881,
+            "Art.Bez.1": "6003-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1064920,
+        "product_code": "6005",
+        "full_designation": "6005-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 25,
+        "source_row": {
+            "Art.Nr.": 1064920,
+            "Art.Bez.1": "6005-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1065479,
+        "product_code": "6202",
+        "full_designation": "6202-2RSH SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "62",
+        "bore_mm": 15,
+        "source_row": {
+            "Art.Nr.": 1065479,
+            "Art.Bez.1": "6202-2RSH",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1132049,
+        "product_code": "SUC206",
+        "full_designation": "SUC206 nan",
+        "manufacturer": "Unknown",
+        "series": "Unknown",
+        "bore_mm": null,
+        "source_row": {
+            "Art.Nr.": 1132049,
+            "Art.Bez.1": "SUC206",
+            "Art.Bez.2": NaN
+        }
+    },
+    {
+        "article_number": 1064994,
+        "product_code": "6009",
+        "full_designation": "6009-2RS1 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 45,
+        "source_row": {
+            "Art.Nr.": 1064994,
+            "Art.Bez.1": "6009-2RS1",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1064943,
+        "product_code": "6006",
+        "full_designation": "6006-2RS1/C3 SKF Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "SKF",
+        "series": "60",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1064943,
+            "Art.Bez.1": "6006-2RS1/C3",
+            "Art.Bez.2": "SKF Rillenkugellager, einreihig, abgedichtet"
+        }
+    },
+    {
+        "article_number": 1100070,
+        "product_code": "6206",
+        "full_designation": "6206-2Z-C3 FAG Rillenkugellager, einreihig, abgedeckt",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1100070,
+            "Art.Bez.1": "6206-2Z-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedeckt"
+        }
+    },
+    {
+        "article_number": 1100023,
+        "product_code": "6206",
+        "full_designation": "6206-C-2HRS-C3 FAG Rillenkugellager, einreihig, abgedichtet",
+        "manufacturer": "FAG",
+        "series": "62",
+        "bore_mm": 30,
+        "source_row": {
+            "Art.Nr.": 1100023,
+            "Art.Bez.1": "6206-C-2HRS-C3",
+            "Art.Bez.2": "FAG Rillenkugellager, einreihig, abgedichtet"
+        }
+    }
+]

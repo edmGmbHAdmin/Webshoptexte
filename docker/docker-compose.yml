@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  playwright-mcp:
+    build: .
+    container_name: mcp-playwright-server
+    restart: unless-stopped
+    environment:
+      - PLAYWRIGHT_HEADLESS=true
+      - PLAYWRIGHT_TIMEOUT=30000
+      - NODE_ENV=production
+    volumes:
+      - ../data:/workspace/data
+      - ../output:/workspace/output
+      - ./cache:/app/cache
+    networks:
+      - mcp-network
+    ports:
+      - "3000:3000"
+    mem_limit: 2g
+    cpus: 1.0
+
+  mcp-playwright-2:
+    build: .
+    container_name: mcp-playwright-server-2
+    restart: unless-stopped
+    environment:
+      - PLAYWRIGHT_HEADLESS=true
+      - PLAYWRIGHT_TIMEOUT=30000
+      - NODE_ENV=production
+      - PORT=3001
+    volumes:
+      - ../data:/workspace/data
+      - ../output:/workspace/output
+      - ./cache:/app/cache
+    networks:
+      - mcp-network
+    ports:
+      - "3001:3001"
+    mem_limit: 2g
+    cpus: 1.0
+
+  mcp-playwright-3:
+    build: .
+    container_name: mcp-playwright-server-3
+    restart: unless-stopped
+    environment:
+      - PLAYWRIGHT_HEADLESS=true
+      - PLAYWRIGHT_TIMEOUT=30000
+      - NODE_ENV=production
+      - PORT=3002
+    volumes:
+      - ../data:/workspace/data
+      - ../output:/workspace/output
+      - ./cache:/app/cache
+    networks:
+      - mcp-network
+    ports:
+      - "3002:3002"
+    mem_limit: 2g
+    cpus: 1.0
+
+networks:
+  mcp-network:
+    driver: bridge
